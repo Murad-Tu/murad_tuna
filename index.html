@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Murad Tuna | Full-Stack Developer & Digital Creator</title>
+    <meta name="description"
+        content="Murad Tuna — Full-Stack Developer & Digital Creator. I build stunning, high-performance websites and digital experiences that grow your brand and business.">
+    <!-- favicon -->
+    <link rel="shortcut icon" href="resources/images/favicon.png" type="image/x-icon">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600&family=Space+Grotesk:wght@700;800&family=Montserrat:wght@700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+    <!-- Background Gradient Overlay -->
+    <div class="dynamic-bg"></div>
+
+    <!-- Mobile Hamburger Header -->
+    <nav class="navbar navbar-dark mobile-header d-md-none fixed-top glass-panel px-3 z-index-3">
+        <div class="container-fluid">
+            <a class="navbar-brand logo" href="#home"><img src="./resources/images/murad_logo.png" alt="Murad Tuna"
+                    class="w-25"></a>
+            <button class="navbar-toggler border-0 shadow-none text-white" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#mobileSidebar">
+                <i class="fas fa-bars fs-2 text-accent-red"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Offcanvas Sidebar -->
+    <div class="offcanvas offcanvas-end text-bg-dark mobile-offcanvas d-md-none z-index-4" tabindex="-1"
+        id="mobileSidebar">
+        <div class="offcanvas-header border-bottom border-secondary border-opacity-25">
+            <h5 class="offcanvas-title logo"><img src="./resources/images/murad_logo.png" alt="" class="w-25"></h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <ul class="navbar-nav mb-auto fs-4">
+                <li class="nav-item mb-3"><a class="nav-link text-white offcanvas-link nav-hover-fx" href="#home"
+                        data-bs-dismiss="offcanvas"><i class="fas fa-home me-3 text-accent-red"></i>Home</a></li>
+                <li class="nav-item mb-3"><a class="nav-link text-white offcanvas-link nav-hover-fx" href="#about"
+                        data-bs-dismiss="offcanvas"><i class="fas fa-user me-3 text-success"></i>About</a></li>
+                <li class="nav-item mb-3"><a class="nav-link text-white offcanvas-link nav-hover-fx" href="#skills"
+                        data-bs-dismiss="offcanvas"><i class="fas fa-code me-3 text-accent-red"></i>Skills</a></li>
+                <li class="nav-item mb-3"><a class="nav-link text-white offcanvas-link nav-hover-fx" href="#portfolio"
+                        data-bs-dismiss="offcanvas"><i class="fas fa-briefcase me-3 text-success"></i>Portfolio</a></li>
+                <li class="nav-item mb-3"><a class="nav-link text-white offcanvas-link nav-hover-fx" href="#contact"
+                        data-bs-dismiss="offcanvas"><i class="fas fa-envelope me-3 text-accent-red"></i>Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Tablet Header -->
+    <nav
+        class="navbar navbar-expand-md navbar-dark tablet-header d-none d-md-flex d-lg-none fixed-top glass-panel px-4 z-index-3 w-100">
+        <a class="navbar-brand logo" href="#home"><img src="./resources/images/murad_logo.png" alt="" class="w-25"></a>
+        <div class="collapse navbar-collapse justify-content-end">
+            <ul class="navbar-nav gap-4">
+                <li class="nav-item"><a class="nav-link text-white nav-hover-fx" href="#home"><i
+                            class="fas fa-home me-2 text-accent-red"></i>Home</a></li>
+                <li class="nav-item"><a class="nav-link text-white nav-hover-fx" href="#about"><i
+                            class="fas fa-user me-2 text-success"></i>About</a></li>
+                <li class="nav-item"><a class="nav-link text-white nav-hover-fx" href="#skills"><i
+                            class="fas fa-code me-2 text-accent-red"></i>Skills</a></li>
+                <li class="nav-item"><a class="nav-link text-white nav-hover-fx" href="#portfolio"><i
+                            class="fas fa-briefcase me-2 text-success"></i>Portfolio</a></li>
+                <li class="nav-item"><a class="nav-link text-white nav-hover-fx" href="#contact"><i
+                            class="fas fa-envelope me-2 text-accent-red"></i>Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Desktop Sidebar -->
+    <aside class="desktop-sidebar d-none d-lg-flex flex-column align-items-center py-5 z-index-3">
+        <div class="profile-container mb-4 reveal-top delay-2">
+            <img src="resources/images/yellowbg.png" alt="Murad Tuna" class="profile-img">
+        </div>
+        <h3 class="text-white fw-bold mb-1 text-center px-2 reveal-left">Murad Tuna</h3>
+        <p class="text-accent-red small mb-1 text-center fw-bold" style="font-size:0.78rem; letter-spacing:1.5px;">
+            FULL-STACK DEVELOPER</p>
+        <p class="text-white-50 small mb-5 text-center px-3" style="font-size:0.8rem;">Turning Ideas Into
+            Reality.<br><span class="text-accent-yellow">Design</span><span
+                class="text-accent-red">.Code.</span></span><span class="text-success">Growth.</span></p>
+
+        <ul class="nav flex-column w-100 px-4 mb-auto sidebar-nav gap-2">
+            <li class="nav-item"><a href="#home" class="nav-link active nav-hover-fx"><i
+                        class="fas fa-home me-3 text-accent-red"></i>Home</a></li>
+            <li class="nav-item"><a href="#about" class="nav-link nav-hover-fx"><i
+                        class="fas fa-user me-3 text-success"></i>About</a></li>
+            <li class="nav-item"><a href="#skills" class="nav-link nav-hover-fx"><i
+                        class="fas fa-code me-3 text-accent-yellow"></i>Skills</a></li>
+            <li class="nav-item"><a href="#portfolio" class="nav-link nav-hover-fx"><i
+                        class="fas fa-briefcase me-3 text-success"></i>Portfolio</a></li>
+            <li class="nav-item"><a href="#contact" class="nav-link nav-hover-fx"><i
+                        class="fas fa-envelope me-3 text-accent-cyan"></i>Contact</a></li>
+        </ul>
+
+        <div class="sidebar-footer w-100 px-4 text-center mt-4">
+            <div class="d-flex justify-content-center gap-3 mb-3">
+                <a href="https://github.com/Murad-Tu" target="_blank" rel="noopener noreferrer" class="social-icon text-white" title="GitHub"><i
+                        class="fab fa-github text-accent-red"></i></a>
+                <a href="https://t.me/MT_2031" target="_blank" rel="noopener noreferrer" class="social-icon text-white" title="Telegram"><i
+                        class="fab fa-telegram text-accent-yellow"></i></a>
+                <a href="https://www.instagram.com/probmass" target="_blank" rel="noopener noreferrer" class="social-icon text-white" title="Instagram"><i
+                        class="fab fa-instagram text-success"></i></a>
+                <a href="https://www.youtube.com/@mt_2031" target="_blank" rel="noopener noreferrer" class="social-icon text-white" title="YouTube"><i
+                        class="fab fa-youtube text-accent-red"></i></a>
+            </div>
+            <p class="text-white-50 small mb-3"><i class="fas fa-phone-alt me-2 text-success"></i>+251 903300427</p>
+            <a href="#contact" class="btn btn-primary-custom w-100">Hire Me Now</a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- ============ HERO SECTION ============ -->
+        <section id="home" class="hero d-flex align-items-center ">
+            <div class="container">
+                <div class="row align-items-center">
+                    <!-- Image -->
+                    <div
+                        class="col-lg-5 position-relative z-index-2 mt-5 mt-lg-0 d-flex justify-content-center order-1 order-lg-1 reveal-top">
+                        <div class="hero-animated-border ">
+                            <img src="resources/images/muradcoded.png" alt="Murad Tuna — Full-Stack Developer"
+                                class="img-fluid d-none d-lg-block"
+                                style="object-fit: cover; width: 400px; max-width: 100%; aspect-ratio: 1/1;">
+                            <img src="resources/images/redbg.png" alt="Murad Tuna — Full-Stack Developer"
+                                class="img-fluid d-lg-none d-sm-block"
+                                style="object-fit: cover; width: 400px; max-width: 100%; aspect-ratio: 1/1;">
+                        </div>
+                    </div>
+                    <!-- Text -->
+                    <div
+                        class="col-lg-7 hero-content z-index-2 pt-5 pt-lg-0 text-center order-2 order-lg-3 reveal-bottom">
+                        <span class="section-label reveal-top"> Welcome I'm Available for Work</span>
+                        <h1 class="hero-title text-white mb-3 reveal-top delay-1">
+                            I'm <span class="text-accent-yellow">Murad Tuna</span>
+                        </h1>
+                        <h2 class="section-title text-accent-cyan mb-4 fw-bold reveal-top delay-2" style="height:60px;">
+                            <span id="typed-roles"></span>
+                        </h2>
+                        <p class="lead text-white-50 mb-5 body-text reveal-top delay-3"
+                            style="max-width:560px; margin:0 auto 2rem;">
+                            I don't just build websites I build <strong class="text-white">digital engines</strong> that
+                            attract customers, grow brands, and generate real results for your business. Ready to stand
+                            out from your competition?
+                        </p>
+                        <div
+                            class="d-flex flex-wrap gap-3 align-items-center justify-content-center reveal-top delay-4">
+                            <a href="#portfolio" class="cta-btn cta-btn-primary pulse-anim">
+                                <i class="fas fa-rocket"></i> See My Work
+                            </a>
+                            <a href="#contact" class="cta-btn cta-btn-outline">
+                                <i class="fas fa-paper-plane"></i> Let's Talk
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ ABOUT SECTION ============ -->
+        <section id="about" class="about-section py-5">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="row mb-2 text-center">
+                    <div class="col-12 reveal-top">
+                        <span class="section-label">Who I Am ?</span>
+                        <h2 class="section-title text-white mt-1">About Me</h2>
+                        <div class="section-divider"></div>
+                    </div>
+                </div>
+
+                <div class="row align-items-center g-5">
+                    <!-- Image side -->
+                    <div class="col-lg-5 order-3 justify-content-center reveal-right">
+                        <div class="hero-animated-border">
+                            <img src="resources/images/yellowbg.png" alt="Murad Tuna" class="img-fluid"
+                                style="object-fit:cover; width:400px; max-width:100%; aspect-ratio:1/1;">
+                        </div>
+                    </div>
+
+                    <!-- Text side -->
+                    <div class="col-lg-7 text-start pr-2 order-1 p-5 reveal-bottom">
+                        <span class="section-label">My Story</span>
+                        <h3 class="text-white fw-bold mb-2" style="font-size:1.9rem; line-height:1.2;">
+                            Building More Than Websites <br>
+                            <span class="text-accent-yellow">Design</span><span
+                                class="text-accent-red">.Code.</span></span><span class="text-success">Growth.</span>
+                        </h3>
+                        <p class="text-white-50 body-text lh-3 mb-2">
+                            I'm <strong class="text-white">Murad Tuna</strong>, a Full-Stack Developer and an
+                            Information Technology student at <strong class="text-white">Arba Minch University</strong>
+                            and a passionate Full-Stack <em>Developer</em>.
+                        </p>
+                        <p class="text-white-50 body-text lh-lg mb-2 ml-5">
+                            <span class="text-accent-red">My mission is</span> : <strong class="text-white">To bring
+                                your idea to life</strong> and help your brand grow.
+                        </p>
+
+                        <!-- Personal Info Cards -->
+                        <div class="row g-2">
+                            <div class="col-md-6 ">
+                                <div class="info-card reveal-bottom">
+                                    <div class="info-icon" style="background: rgba(255,59,48,0.15); color:#FF3B30;"><i
+                                            class="fas fa-user"></i></div>
+                                    <div>
+                                        <div class="info-label">Full Name</div>
+                                        <div class="info-value">Murad Tuna</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="info-card reveal-bottom">
+                                    <div class="info-icon" style="background: rgba(34,197,94,0.15); color:#22C55E;"><i
+                                            class="fas fa-map-marker-alt"></i></div>
+                                    <div>
+                                        <div class="info-label">Location</div>
+                                        <div class="info-value">Arboye, Oromia, Ethiopia 🇪🇹</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="info-card reveal-bottom">
+                                    <div class="info-icon" style="background: rgba(250,204,21,0.15); color:#FACC15;"><i
+                                            class="fas fa-graduation-cap"></i></div>
+                                    <div>
+                                        <div class="info-label">University</div>
+                                        <div class="info-value">Arba Minch University</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="info-card reveal-bottom">
+                                    <div class="info-icon" style="background: rgba(255,59,48,0.15); color:#FF3B30;"><i
+                                            class="fas fa-laptop-code"></i></div>
+                                    <div>
+                                        <div class="info-label">Specialization</div>
+                                        <div class="info-value">Full-Stack Development</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="info-card reveal-bottom">
+                                    <div class="info-icon" style="background: rgba(34,197,94,0.15); color:#22C55E;"><i
+                                            class="fas fa-bullseye"></i></div>
+                                    <div>
+                                        <div class="info-label">My Goal</div>
+                                        <div class="info-value">Bring your idea to life</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="info-card reveal-bottom">
+                                    <div class="info-icon" style="background: rgba(250,204,21,0.15); color:#FACC15;"><i
+                                            class="fas fa-check-circle"></i></div>
+                                    <div>
+                                        <div class="info-label">Status</div>
+                                        <div class="info-value" style="color:#22C55E;">✅ Available for Hire</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- About CTA -->
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+                            <a href="#contact" class="cta-btn cta-btn-primary"><i class="fas fa-handshake"></i> Work
+                                With Me</a>
+                            <a href="resources/Murad_Tuna_Hussien_Resume.docx" download class="cta-btn cta-btn-outline"><i
+                                    class="fas fa-download"></i> Download CV</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Why Choose Me Row -->
+                <div class="row mt-6 g-4 mt-5 text-center">
+                    <div class="col-12 text-center mb-3 reveal-top">
+                        <span class="section-label">Why Clients Choose Me ?</span>
+                        <h3 class="text-white fw-bold mt-2">What I Bring to Your Project</h3>
+                    </div>
+                    <div class="col-md-3 col-sm-6 reveal-right delay-1">
+                        <div class="why-card">
+                            <div class="why-icon" style="background: rgba(255,59,48,0.15);"><i
+                                    class="fas fa-bolt text-accent-red"></i></div>
+                            <h5 class="text-white fw-bold mb-2">Fast Delivery</h5>
+                            <p class="text-white-50 small mb-0">I respect your time and business deadlines. Every
+                                project is delivered on schedule no excuses.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 reveal-top delay-2">
+                        <div class="why-card">
+                            <div class="why-icon" style="background: rgba(34,197,94,0.15);"><i
+                                    class="fas fa-mobile-alt text-success"></i></div>
+                            <h5 class="text-white fw-bold mb-2">100% Responsive</h5>
+                            <p class="text-white-50 small mb-0">Your website will look and work flawlessly on every
+                                device phone, tablet, and desktop.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 reveal-bottom delay-3">
+                        <div class="why-card">
+                            <div class="why-icon" style="background: rgba(250,204,21,0.15);"><i
+                                    class="fas fa-palette text-accent-yellow"></i></div>
+                            <h5 class="text-white fw-bold mb-2">Clean Design</h5>
+                            <p class="text-white-50 small mb-0">Modern, professional designs that make your brand
+                                unforgettable and your customers trust you instantly.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 reveal-right delay-4">
+                        <div class="why-card">
+                            <div class="why-icon" style="background: rgba(255,59,48,0.15);"><i
+                                    class="fas fa-headset text-accent-red"></i></div>
+                            <h5 class="text-white fw-bold mb-2">Full Support</h5>
+                            <p class="text-white-50 small mb-0">I don't disappear after launch. I'm here to support,
+                                update, and grow your project with you.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ SKILLS SECTION ============ -->
+        <section id="skills" class="skills-section py-5">
+            <div class="container">
+                <div class="row mb-5 text-center">
+                    <div class="col-12 reveal-top">
+                        <span class="section-label">What I Know ?</span>
+                        <h2 class="section-title text-white mt-2">My Skills</h2>
+                        <div class="section-divider"></div>
+                        <p class="text-white-50 mt-3 body-text mx-auto" style="max-width:600px;">These are the
+                            technologies and tools I use to build fast, modern, and beautiful digital products for you.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Core skills with progress bars -->
+                <div class="row justify-content-center z-index-2 mb-5">
+                    <div class="col-lg-8">
+                        <div class="skill-item mb-4 reveal-top delay-1">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-white fw-bold fs-5 d-flex align-items-center"><i
+                                        class="fab fa-html5 text-accent-red me-3 fs-3"></i> HTML5</span>
+                                <span class="skill-percent text-accent-red fw-bold fs-5" data-target="99.9">0%</span>
+                            </div>
+                            <div class="progress"
+                                style="height:22px; background:rgba(255,255,255,0.08); border-radius:10px;">
+                                <div class="progress-bar bg-danger skill-bar" role="progressbar"
+                                    style="width:0%; border-radius:10px; transition:width 1.5s ease;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item mb-4 reveal-top delay-2">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-white fw-bold fs-5 d-flex align-items-center"><i
+                                        class="fab fa-css3-alt text-success me-3 fs-3"></i> CSS3 & Responsive
+                                    Design</span>
+                                <span class="skill-percent text-accent-red fw-bold fs-5" data-target="99.9">0%</span>
+                            </div>
+                            <div class="progress"
+                                style="height:22px; background:rgba(255,255,255,0.08); border-radius:10px;">
+                                <div class="progress-bar bg-success skill-bar" role="progressbar"
+                                    style="width:0%; border-radius:10px; transition:width 1.5s ease;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item mb-4 reveal-right delay-3" style="transition-duration:2s;">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-white fw-bold fs-5 d-flex align-items-center"><i
+                                        class="fab fa-js-square text-accent-yellow me-3 fs-3"></i> JavaScript</span>
+                                <span class="skill-percent text-accent-red fw-bold fs-5" data-target="99.9">0%</span>
+                            </div>
+                            <div class="progress"
+                                style="height:22px; background:rgba(255,255,255,0.08); border-radius:10px;">
+                                <div class="progress-bar skill-bar" role="progressbar"
+                                    style="width:0%; border-radius:10px; background:#FACC15; transition:width 1.5s ease;">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item mb-4 reveal-right delay-4" style="transition-duration:2s;">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-white fw-bold fs-5 d-flex align-items-center"><i
+                                        class="fab fa-bootstrap text-accent-cyan me-3 fs-3"></i> Bootstrap</span>
+                                <span class="skill-percent text-accent-cyan fw-bold fs-5" data-target="99.9">0%</span>
+                            </div>
+                            <div class="progress"
+                                style="height:22px; background:rgba(255,255,255,0.08); border-radius:10px;">
+                                <div class="progress-bar bg-primary skill-bar" role="progressbar"
+                                    style="width:0%; border-radius:10px; transition:width 1.5s ease;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item mb-4 reveal-right" style="transition-duration:2.2s;">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-white fw-bold fs-5 d-flex align-items-center"><i
+                                        class="fas fa-database text-accent-red me-3 fs-3"></i> Database Design</span>
+                                <span class="skill-percent text-accent-red fw-bold fs-5" data-target="99.9">0%</span>
+                            </div>
+                            <div class="progress"
+                                style="height:22px; background:rgba(255,255,255,0.08); border-radius:10px;">
+                                <div class="progress-bar bg-danger skill-bar" role="progressbar"
+                                    style="width:0%; border-radius:10px; transition:width 1.5s ease;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Tags Grid -->
+                <div class="row">
+                    <div class="col-12">
+                        <h5 class="text-center text-white-50 mb-4 fw-normal"
+                            style="font-size:0.9rem; letter-spacing:2px; text-transform:uppercase;">Also Working With
+                        </h5>
+                        <div class="skill-tag-grid justify-content-center reveal-bottom">
+                            <div class="skill-tag"><i class="fab fa-react text-accent-cyan"></i> React (Learning)</div>
+                            <div class="skill-tag"><i class="fab fa-node-js text-success"></i> Node.js</div>
+                            <div class="skill-tag"><i class="fas fa-server text-accent-yellow"></i> Express.js</div>
+                            <div class="skill-tag"><i class="fas fa-leaf text-success"></i> MongoDB</div>
+                            <div class="skill-tag"><i class="fab fa-python text-accent-cyan"></i> Python</div>
+                            <div class="skill-tag"><i class="fab fa-java text-accent-red"></i> Java</div>
+                            <div class="skill-tag"><i class="fab fa-git-alt text-accent-red"></i> Git & GitHub</div>
+                            <div class="skill-tag"><i class="fab fa-figma text-accent-yellow"></i> Figma / UI Design
+                            </div>
+                            <div class="skill-tag"><i class="fas fa-photo-video text-success"></i> Video Editing</div>
+                            <div class="skill-tag"><i class="fas fa-paint-brush text-accent-red"></i> Graphic Design
+                            </div>
+                            <div class="skill-tag"><i class="fas fa-tools text-white-50"></i> VS Code</div>
+                            <div class="skill-tag"><i class="fas fa-search text-accent-cyan"></i> Chrome DevTools</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PORTFOLIO SECTION ============ -->
+        <section id="portfolio" class="portfolio-section py-5 overflow-hidden">
+            <div class="container">
+                <div class="row mb-2 text-center">
+                    <div class="col-12 reveal-top">
+                        <span class="section-label">My Work</span>
+                        <h2 class="section-title text-white mt-2">Projects</h2>
+                        <div class="section-divider"></div>
+                        <p class="text-white-50 mt-3 body-text mx-auto" style="max-width:600px;">Every project here is a
+                            real solution built to solve real problems. Swipe to explore and see what I can build for
+                            you.</p>
+                    </div>
+                </div>
+
+                <div class="row reveal-bottom delay-1 z-index-2">
+                    <div class="col-12">
+                        <div class="swiper portfolioSwiper">
+                            <div class="swiper-wrapper">
+
+                                <!-- Card 1: ChatGPT Clone -->
+                                <div class="swiper-slide project-card port-img-chatgpt">
+                                    <div class="project-logo-showcase">
+                                        <div class="logo-pair">
+                                            <div class="logo-chip logo-chip-chatgpt" title="ChatGPT">
+                                                <svg viewBox="0 0 24 24" width="40" height="40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="ChatGPT Logo">
+                                                    <path fill="#10A37F" d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/>
+                                                </svg>
+                                            </div>
+                                            <span class="logo-vs-badge">VS</span>
+                                            <div class="logo-chip logo-chip-react" title="React">
+                                                <svg viewBox="0 0 24 24" width="42" height="42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="React Logo">
+                                                    <circle cx="12" cy="12" r="2.1" fill="#61DAFB"/>
+                                                    <g stroke="#61DAFB" stroke-width="1.2" fill="none">
+                                                        <ellipse cx="12" cy="12" rx="10" ry="3.8"/>
+                                                        <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(60 12 12)"/>
+                                                        <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(120 12 12)"/>
+                                                    </g>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <span class="badge mb-1"
+                                            style="background:rgba(16,163,127,0.2); color:#10A37F; border:1px solid #10A37F; border-radius:50px; padding:5px 14px;">AI Web App</span>
+                                        <h3 class="text-white mb-1 project-title">ChatGPT Clone</h3>
+                                        <p class="text-white-50 body-text small">An AI-powered conversational interface inspired by ChatGPT with clean, responsive UX.</p>
+                                        <div class="mt-3 badges d-flex flex-wrap gap-2">
+                                            <span class="badge bg-dark border border-secondary text-accent-cyan">React</span>
+                                            <span class="badge bg-dark border border-secondary text-success">AI API</span>
+                                            <span class="badge bg-dark border border-secondary text-white">Vercel</span>
+                                        </div>
+                                        <div class="d-flex gap-2 mt-3">
+                                            <a href="https://chatgpt-clone-silk.vercel.app" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-red"><i
+                                                    class="fas fa-external-link-alt me-1"></i> Live Demo</a>
+                                            <a href="https://github.com/Murad-Tu/chatgpt-clone" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-outline"><i
+                                                    class="fab fa-github me-1"></i> Source</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 2: Netflix Clone -->
+                                <div class="swiper-slide project-card port-img-netflix">
+                                    <div class="project-logo-showcase">
+                                        <div class="logo-pair">
+                                            <div class="logo-chip logo-chip-netflix" title="Netflix">
+                                                <svg viewBox="0 0 24 24" width="38" height="38" xmlns="http://www.w3.org/2000/svg" aria-label="Netflix Logo">
+                                                    <path fill="#B1060F" d="M5.4 2h3.7v20H5.4zM14.9 2h3.7v20h-3.7z"/>
+                                                    <path fill="#E50914" d="M5.4 2h3.9l9.3 20h-3.9z"/>
+                                                </svg>
+                                            </div>
+                                            <span class="logo-vs-badge">VS</span>
+                                            <div class="logo-chip logo-chip-react" title="React">
+                                                <svg viewBox="0 0 24 24" width="42" height="42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="React Logo">
+                                                    <circle cx="12" cy="12" r="2.1" fill="#61DAFB"/>
+                                                    <g stroke="#61DAFB" stroke-width="1.2" fill="none">
+                                                        <ellipse cx="12" cy="12" rx="10" ry="3.8"/>
+                                                        <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(60 12 12)"/>
+                                                        <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(120 12 12)"/>
+                                                    </g>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <span class="badge mb-1"
+                                            style="background:rgba(229,9,20,0.2); color:#E50914; border:1px solid #E50914; border-radius:50px; padding:5px 14px;">Streaming UI</span>
+                                        <h3 class="text-white mb-1 project-title">Netflix Clone</h3>
+                                        <p class="text-white-50 body-text small">A sleek movie browsing and trailer streaming web app inspired by Netflix.</p>
+                                        <div class="mt-3 badges d-flex flex-wrap gap-2">
+                                            <span class="badge bg-dark border border-secondary text-accent-red">React</span>
+                                            <span class="badge bg-dark border border-secondary text-accent-yellow">TMDB API</span>
+                                            <span class="badge bg-dark border border-secondary text-white">Vercel</span>
+                                        </div>
+                                        <div class="d-flex gap-2 mt-3">
+                                            <a href="https://netflix-clone-ivory-one-59.vercel.app" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-red"><i
+                                                    class="fas fa-external-link-alt me-1"></i> Live Demo</a>
+                                            <a href="https://github.com/Murad-Tu/netflix_clone" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-outline"><i
+                                                    class="fab fa-github me-1"></i> Source</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 3: Evangadi Forum -->
+                                <div class="swiper-slide project-card port-img-evangadi">
+                                    <div class="project-logo-showcase">
+                                        <div class="evangadi-logo-card">
+                                            <img src="resources/images/evangadi-forum-logo.png" alt="Evangadi Forum Logo" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <span class="badge mb-1"
+                                            style="background:rgba(249,115,22,0.2); color:#F97316; border:1px solid #F97316; border-radius:50px; padding:5px 14px;">Full-Stack</span>
+                                        <h3 class="text-white mb-1 project-title">Evangadi Forum</h3>
+                                        <p class="text-white-50 body-text small">An AI-powered Q&A community forum for developers to ask questions and share answers.</p>
+                                        <div class="mt-3 badges d-flex flex-wrap gap-2">
+                                            <span class="badge bg-dark border border-secondary text-accent-cyan">React</span>
+                                            <span class="badge bg-dark border border-secondary text-success">Node.js</span>
+                                            <span class="badge bg-dark border border-secondary text-accent-yellow">MySQL</span>
+                                        </div>
+                                        <div class="d-flex gap-2 mt-3">
+                                            <a href="https://forum.abdisawaritu.com/" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-red"><i
+                                                    class="fas fa-external-link-alt me-1"></i> Live Demo</a>
+                                            <a href="https://github.com/Murad-Tu/ai-powered-evangadi-forum" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-outline"><i
+                                                    class="fab fa-github me-1"></i> Source</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 4: Personal Portfolio -->
+                                <div class="swiper-slide project-card port-img-1">
+                                    <div class="project-content">
+                                        <span class="badge mb-1"
+                                            style="background:rgba(255,59,48,0.2); color:#FF3B30; border:1px solid #FF3B30; border-radius:50px; padding:5px 14px;">Portfolio</span>
+                                        <h3 class="text-white mb-1 project-title">My Portfolio</h3>
+                                        <p class="text-white-50 body-text small">A premium one-page portfolio showcasing skills, projects, and interactive 3D globe.</p>
+                                        <div class="mt-3 badges d-flex flex-wrap gap-2">
+                                            <span
+                                                class="badge bg-dark border border-secondary text-accent-red">HTML5</span>
+                                            <span class="badge bg-dark border border-secondary text-success">CSS3</span>
+                                            <span
+                                                class="badge bg-dark border border-secondary text-accent-yellow">JavaScript</span>
+                                        </div>
+                                        <div class="d-flex gap-2 mt-3">
+                                            <a href="#home" class="project-btn project-btn-red"><i
+                                                    class="fas fa-eye me-1"></i> Live Site</a>
+                                            <a href="https://github.com/Murad-Tu/mt-murad-tuna" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-outline"><i
+                                                    class="fab fa-github me-1"></i> Source</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 5: Gym Management System -->
+                                <div class="swiper-slide project-card port-img-2">
+                                    <div class="project-content">
+                                        <span class="badge mb-1"
+                                            style="background:rgba(34,197,94,0.2); color:#22C55E; border:1px solid #22C55E; border-radius:50px; padding:5px 14px;">University
+                                            Project</span>
+                                        <h3 class="text-white mb-1 project-title">Gym Management System</h3>
+                                        <p class="text-white-50 body-text small">A full database-driven system to manage
+                                            gym.</p>
+                                        <div class="mt-3 badges d-flex flex-wrap gap-2">
+                                            <span
+                                                class="badge bg-dark border border-secondary text-accent-cyan">MySQL</span>
+                                            <span class="badge bg-dark border border-secondary text-white">Database
+                                                Design</span>
+                                        </div>
+                                        <div class="d-flex gap-2 mt-3">
+                                            <a href="#contact" class="project-btn project-btn-red"><i
+                                                    class="fas fa-envelope me-1"></i> Request Demo</a>
+                                            <a href="https://github.com/Murad-Tu" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-outline"><i
+                                                    class="fab fa-github me-1"></i> GitHub</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 6: AMUYe Community Platform -->
+                                <div class="swiper-slide project-card port-img-3">
+                                    <div class="project-content">
+                                        <span class="badge mb-1"
+                                            style="background:rgba(250,204,21,0.2); color:#FACC15; border:1px solid #FACC15; border-radius:50px; padding:5px 14px;">Community</span>
+                                        <h3 class="text-white mb-1 project-title">AMUYe Community Platform</h3>
+                                        <p class="text-white-50 body-text small">A collaborative platform built to
+                                            connect university students.</p>
+                                        <div class="mt-3 badges d-flex flex-wrap gap-2">
+                                            <span
+                                                class="badge bg-dark border border-secondary text-accent-yellow">JavaScript</span>
+                                            <span
+                                                class="badge bg-dark border border-secondary text-success">React</span>
+                                        </div>
+                                        <div class="d-flex gap-2 mt-3">
+                                            <a href="#contact" class="project-btn project-btn-red"><i
+                                                    class="fas fa-envelope me-1"></i> Request Demo</a>
+                                            <a href="https://github.com/Murad-Tu" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-outline"><i
+                                                    class="fab fa-github me-1"></i> GitHub</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 7: Campus Car Wash System -->
+                                <div class="swiper-slide project-card port-img-4">
+                                    <div class="project-content">
+                                        <span class="badge mb-1"
+                                            style="background:rgba(255,59,48,0.2); color:#FF3B30; border:1px solid #FF3B30; border-radius:50px; padding:5px 14px;">Business</span>
+                                        <h3 class="text-white mb-1 project-title">Campus Car Wash System</h3>
+                                        <p class="text-white-50 body-text small">A booking and management system for a
+                                            campus car washing service.</p>
+                                        <div class="mt-3 badges d-flex flex-wrap gap-2">
+                                            <span
+                                                class="badge bg-dark border border-secondary text-accent-red">HTML5</span>
+                                            <span class="badge bg-dark border border-secondary text-success">CSS</span>
+                                            <span
+                                                class="badge bg-dark border border-secondary text-accent-yellow">JS</span>
+                                        </div>
+                                        <div class="d-flex gap-2 mt-3">
+                                            <a href="#contact" class="project-btn project-btn-red"><i
+                                                    class="fas fa-envelope me-1"></i> Request Demo</a>
+                                            <a href="https://github.com/Murad-Tu" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-outline"><i
+                                                    class="fab fa-github me-1"></i> GitHub</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 8: Addis Honey Production -->
+                                <div class="swiper-slide project-card port-img-5">
+                                    <div class="project-content">
+                                        <span class="badge mb-1"
+                                            style="background:rgba(34,197,94,0.2); color:#22C55E; border:1px solid #22C55E; border-radius:50px; padding:5px 14px;">Business</span>
+                                        <h3 class="text-white mb-1 project-title">Addis Honey Production</h3>
+                                        <p class="text-white-50 body-text small">A professional business website for a
+                                            honey production company.</p>
+                                        <div class="mt-3 badges d-flex flex-wrap gap-2">
+                                            <span
+                                                class="badge bg-dark border border-secondary text-accent-cyan">HTML/CSS</span>
+                                            <span
+                                                class="badge bg-dark border border-secondary text-white">JavaScript</span>
+                                        </div>
+                                        <div class="d-flex gap-2 mt-3">
+                                            <a href="#contact" class="project-btn project-btn-red"><i
+                                                    class="fas fa-envelope me-1"></i> Request Demo</a>
+                                            <a href="https://github.com/Murad-Tu" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-outline"><i
+                                                    class="fab fa-github me-1"></i> GitHub</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 9: Agelgel Restaurant -->
+                                <div class="swiper-slide project-card port-img-6">
+                                    <div class="project-content">
+                                        <span class="badge mb-1"
+                                            style="background:rgba(250,204,21,0.2); color:#FACC15; border:1px solid #FACC15; border-radius:50px; padding:5px 14px;">Coming
+                                            Soon</span>
+                                        <h3 class="text-white mb-1 project-title">Agelgel Restaurant</h3>
+                                        <p class="text-white-50 body-text small">A full-featured restaurant website with
+                                            online menu, reservation system, and delivery tracking </p>
+                                        <div class="mt-3 badges d-flex flex-wrap gap-2">
+                                            <span
+                                                class="badge bg-dark border border-secondary text-accent-yellow">Full-Stack</span>
+                                            <span
+                                                class="badge bg-dark border border-secondary text-success">Node.js</span>
+                                        </div>
+                                        <div class="d-flex gap-2 mt-3">
+                                            <a href="#contact" class="project-btn project-btn-red"><i
+                                                    class="fas fa-clock me-1"></i> In Progress</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination mt-4 position-relative"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- More projects note -->
+                <div class="text-center mt-4 reveal-bottom">
+                    <p class="text-white-50 small mb-3"> <span class="text-accent-cyan">More projects on the way</span>
+                        :- Amazon Clone, Apple Clone, Agelgel Restaurant & more!</p>
+                    <a href="https://github.com/Murad-Tu" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn-ghost"><i
+                            class="fab fa-github me-2"></i> View All on GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CONTACT SECTION ============ -->
+        <section id="contact" class="contact-section py-5 position-relative">
+            <div class="container">
+                <div class="row mb-5 text-center">
+                    <div class="col-12 z-index-2 reveal-bottom">
+                        <span class="section-label">Get In Touch</span>
+                        <h2 class="section-title text-white mt-2">Let's Build Something Amazing Together</h2>
+                        <div class="section-divider"></div>
+                        <p class="text-white-50 mt-3 body-text mx-auto" style="max-width:600px;">
+                            Have a project in mind? A business idea? Or simply want to grow your brand online? I'd love
+                            to hear from you. Every great product starts with a single conversation.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Quick Contact Buttons -->
+                <div class="row g-3 mb-5 justify-content-center z-index-2 reveal-top">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="contact-info-card">
+                            <i class="fas fa-envelope text-accent-red fs-2 mb-2"></i>
+                            <p class="text-white-50 small mb-1">Email</p>
+                            <a href="mailto:muradfuture2031@gmail.com"
+                                class="text-white text-decoration-none small fw-bold"
+                                style="word-break:break-all;">muradfuture2031@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="contact-info-card">
+                            <i class="fas fa-phone text-success fs-2 mb-2"></i>
+                            <p class="text-white-50 small mb-1">Phone / WhatsApp</p>
+                            <a href="tel:+251903300427" class="text-white text-decoration-none small fw-bold">+251
+                                903300427</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="contact-info-card">
+                            <i class="fab fa-telegram text-accent-yellow fs-2 mb-2"></i>
+                            <p class="text-white-50 small mb-1">Telegram</p>
+                            <a href="https://t.me/MT_2031" target="_blank" rel="noopener noreferrer"
+                                class="text-white text-decoration-none small fw-bold">@MT_2031</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="contact-info-card">
+                            <i class="fab fa-github text-accent-red fs-2 mb-2"></i>
+                            <p class="text-white-50 small mb-1">GitHub</p>
+                            <a href="https://github.com/Murad-Tu" target="_blank" rel="noopener noreferrer"
+                                class="text-white text-decoration-none small fw-bold">@Murad-Tu</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Terminal Contact Form -->
+                <div class="row mb-5 z-index-2" style="position:relative; z-index:100;">
+                    <div class="col-12 reveal-top">
+                        <div class="terminal-window" style="background:rgba(11,11,11,0.92);">
+                            <div class="terminal-header d-flex align-items-center px-3">
+                                <div class="terminal-btn close"></div>
+                                <div class="terminal-btn minimize"></div>
+                                <div class="terminal-btn maximize"></div>
+                                <div class="terminal-title mx-auto text-white-50 small" style="font-family:monospace;">
+                                    guest@murad-tuna:~$ send your message here.</div>
+                            </div>
+                            <div class="terminal-body p-4"
+                                style="font-family:'Fira Code','Courier New',Courier,monospace;">
+                                <p class="text-success mb-1">> Connection secure. Ready to receive your project details.
+                                </p>
+                                <p class="text-white-50 mb-4 small">> Fill in the form below I typically respond within
+                                    <span class="text-accent-yellow">24 hours</span>.</p>
+                                <form id="terminal-form" style="position:relative; z-index:200;">
+                                    <div class="row g-3 mb-3">
+                                        <div class="col-md-6">
+                                            <input type="text" name="name"
+                                                style="background:rgba(255,255,255,0.07); border:2px solid #22C55E; border-radius:50px; padding:14px 22px; width:100%; color:#fff; outline:none; font-family:inherit; font-size:1rem; cursor:text;"
+                                                placeholder="👤  Your Name..." required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <input type="email" name="email"
+                                                style="background:rgba(255,255,255,0.07); border:2px solid #22C55E; border-radius:50px; padding:14px 22px; width:100%; color:#fff; outline:none; font-family:inherit; font-size:1rem; cursor:text;"
+                                                placeholder="✉️  Your Email..." required>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <input type="text" name="message"
+                                            style="background:rgba(255,255,255,0.07); border:2px solid #22C55E; border-radius:50px; padding:14px 22px; width:100%; color:#fff; outline:none; font-family:inherit; font-size:1rem; cursor:text;"
+                                            placeholder="💬  Tell me about your project or idea..." required>
+                                    </div>
+                                    <div class="text-center mt-3">
+                                        <button type="submit"
+                                            style="background:transparent; border:2px solid #FF3B30; border-radius:50px; padding:14px 50px; color:#FF3B30; font-weight:700; font-size:1.1rem; cursor:pointer; transition:all 0.3s ease; letter-spacing:1px;"
+                                            onmouseover="this.style.background='rgba(255,59,48,0.15)'; this.style.boxShadow='0 0 25px rgba(255,59,48,0.5)';"
+                                            onmouseout="this.style.background='transparent'; this.style.boxShadow='none';">
+                                            <i class="fas fa-paper-plane me-2"></i> Send Message
+                                        </button>
+                                    </div>
+                                </form>
+                                <div id="terminal-success" class="d-none mt-4 text-center">
+                                    <p class="text-success fs-5">> ✅ Message received! I'll get back to you within 24
+                                        hours.</p>
+                                    <p class="text-white-50">> Thank you for reaching out. Let's build something great!
+                                        🚀</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3D Globe -->
+                <div class="row z-index-2">
+                    <div class="col-12 reveal-bottom">
+                        <div style="position:relative; cursor:pointer; border-radius:20px; overflow:hidden;"
+                            onclick="window.open('https://maps.app.goo.gl/8U8C5Lm2ij9HwQsB6', '_blank')"
+                            title="📍 Open My Location on Google Maps">
+                            <div id="globeViz"
+                                class="globe-container w-100 d-flex justify-content-center align-items-center"
+                                style="min-height:420px; border-radius:20px; overflow:hidden; pointer-events:none;">
+                            </div>
+                            <div
+                                style="position:absolute; bottom:18px; left:50%; transform:translateX(-50%); background:rgba(11,11,11,0.8); border:1px solid rgba(255,255,255,0.15); backdrop-filter:blur(8px); border-radius:50px; padding:10px 24px; display:flex; align-items:center; gap:10px; white-space:nowrap; pointer-events:none;">
+                                <span style="font-size:1.2rem;">📍</span>
+                                <span style="color:#fff; font-size:0.9rem; font-weight:600;">Arboye, Oromia,
+                                    Ethiopia</span>
+                                <span style="color:#FACC15; font-size:0.8rem;">↗ Open in Maps</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ FOOTER ============ -->
+        <footer
+            class="footer py-5 border-top border-secondary border-opacity-25 mt-5 z-index-2 position-relative glass-panel">
+            <div class="container">
+                <div class="row align-items-center text-center g-4">
+                    <div class="col-md-4">
+                        <img src="./resources/images/murad_logo.png" alt="Murad Tuna Logo"
+                            style="height:110px; width: 70%;" class="mb-3">
+                        <p class="text-white-50 body-text small mb-0">Turning Ideas Into Reality.<br>Design. Develop.
+                            Deliver.</p>
+                    </div>
+                    <div class="col-md-4 d-flex flex-column align-items-center">
+                        <h6 class="text-white mb-3"
+                            style="letter-spacing:2px; font-size:0.8rem; text-transform:uppercase;">Quick Links</h6>
+                        <ul class="list-unstyled d-flex flex-column gap-2 align-items-center m-0">
+                            <li><a href="#home" class="text-white-50 text-decoration-none footer-link-hover">Home</a>
+                            </li>
+                            <li><a href="#about" class="text-white-50 text-decoration-none footer-link-hover">About</a>
+                            </li>
+                            <li><a href="#skills"
+                                    class="text-white-50 text-decoration-none footer-link-hover">Skills</a></li>
+                            <li><a href="#portfolio"
+                                    class="text-white-50 text-decoration-none footer-link-hover">Portfolio</a></li>
+                            <li><a href="#contact"
+                                    class="text-white-50 text-decoration-none footer-link-hover">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <div class="d-flex justify-content-center gap-3 mb-3">
+                            <a href="https://github.com/Murad-Tu" target="_blank" rel="noopener noreferrer" class="fs-4 footer-link-hover"
+                                style="color:#fff;" title="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://t.me/MT_2031" target="_blank" rel="noopener noreferrer" class="fs-4 footer-link-hover"
+                                style="color:#26A5E4;" title="Telegram"><i class="fab fa-telegram"></i></a>
+                            <a href="https://www.instagram.com/probmass" target="_blank" rel="noopener noreferrer" class="fs-4 footer-link-hover"
+                                style="color:#E4405F;" title="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.youtube.com/@mt_2031" target="_blank" rel="noopener noreferrer" class="fs-4 footer-link-hover"
+                                style="color:#FF0000;" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                        <p class="text-white-50 mb-0 d-flex align-items-center justify-content-center">
+                            <img src="https://flagcdn.com/w40/et.png" alt="Ethiopia Flag"
+                                style="width:28px;  margin-right:10px;"> <a href="tel:+251903300427" class="text-white-50 text-decoration-none footer-link-hover">+251 903300427</a>
+                        </p>
+                    </div>
+                </div>
+                <hr class="border-secondary border-opacity-25 mt-4">
+                <p class="text-center text-white-50 small mb-0 mt-3">© 2026 <span class="text-white fw-bold">Murad
+                        Tuna</span>. Designed & Built with Murad in Ethiopia 🇪🇹</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- JS Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="https://unpkg.com/globe.gl"></script>
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
